@@ -1,0 +1,15 @@
+import { Module } from '@nestjs/common';
+import { MovieService } from './movie.service';
+import { MovieController } from './movie.controller';
+import {TypeOrmModule} from "@nestjs/typeorm";
+import {MovieEntity} from "./entities/movie.entity";
+import {ActorService} from "../actor/actor.service";
+import {ActorEntity} from "../actor/entities/actors.entity";
+import {MoviePosterEntity} from "./entities/poster.entity";
+
+@Module({
+  imports: [TypeOrmModule.forFeature([MovieEntity, ActorEntity, MoviePosterEntity])],
+  controllers: [MovieController],
+  providers: [MovieService],
+})
+export class MovieModule {}
