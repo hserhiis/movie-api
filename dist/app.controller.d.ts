@@ -5,4 +5,12 @@ export declare class AppController {
     getHello(): {
         message: string;
     };
+    create(title: string): string;
+    getProfile(userAgent: string, host: string): {
+        id: number;
+        name: string;
+        email: string;
+        userAgent: string;
+        host: string;
+    };
 }

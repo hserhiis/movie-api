@@ -67,7 +67,7 @@ let MovieService = class MovieService {
             where: {
                 id: id
             },
-            relations: ['actors', 'posters'],
+            relations: ['actors', 'poster'],
         });
         if (!movie) {
             throw new common_1.NotFoundException(`Movie with id ${id} not found`);

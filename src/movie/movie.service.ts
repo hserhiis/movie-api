@@ -67,7 +67,7 @@ export class MovieService {
             where: {
                 id: id
             },
-            relations: ['actors', 'posters'],
+            relations: ['actors', 'poster'],
         })
 
         if (!movie) {

@@ -11,6 +11,7 @@ import {ReviewEntity} from "../../reviews/entities/review.entity";
 import {ActorEntity} from "../../actor/entities/actors.entity";
 import {MoviePosterEntity} from "./poster.entity";
 import {IsOptional} from "class-validator";
+import {ApiProperty, ApiPropertyOptional} from "@nestjs/swagger";
 
 export enum Genre {
     DRAMA = "drama",
